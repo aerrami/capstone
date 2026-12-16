@@ -1,0 +1,3089 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T04:35:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 41612820,
+  "lat": 42.7751361,
+  "lon": -71.9005564,
+  "tags": {
+    "information": "guidepost",
+    "name": "Mid State Trail Northern Terminus",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 194300362,
+  "lat": 43.8469342,
+  "lon": -71.5203465,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Guinea Pond Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 194652368,
+  "lat": 43.5714715,
+  "lon": -72.0677144,
+  "tags": {
+    "access": "yes",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Bicknell Brook Trail",
+    "operator": "Upper Valley Land Trust"
+  }
+},
+{
+  "type": "node",
+  "id": 194707239,
+  "lat": 44.1793316,
+  "lon": -71.7501171,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Coppermine Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 194777042,
+  "lat": 43.6829130,
+  "lon": -72.3014860,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Alana Cole Conservation Area Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 204126344,
+  "lat": 44.1128270,
+  "lon": -72.9635782,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Battell Trail Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 204132372,
+  "lat": 43.9467110,
+  "lon": -72.9869330,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Chatfield Loop Trailhead",
+    "operator": "US Forest Service",
+    "website": "https://www.fs.usda.gov/recarea/gmfl/recarea/?recid=64995"
+  }
+},
+{
+  "type": "node",
+  "id": 204143595,
+  "lat": 44.0406236,
+  "lon": -72.9532575,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Cooley Glen - Emily Proctor Traihead"
+  }
+},
+{
+  "type": "node",
+  "id": 204187593,
+  "lat": 44.0948675,
+  "lon": -72.9282430,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Lincoln Gap Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 204596706,
+  "lat": 44.2989444,
+  "lon": -72.9188838,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Forest City Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 204609122,
+  "lat": 44.5395530,
+  "lon": -72.7910390,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 204713195,
+  "lat": 44.4377338,
+  "lon": -72.6469767,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Pinnacle Meadow Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 204724954,
+  "lat": 43.7286365,
+  "lon": -72.9376632,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mount Top Trailhead",
+    "operator": "US Forest Service",
+    "website": "https://www.fs.usda.gov/recarea/gmfl/recarea/?recid=65057"
+  }
+},
+{
+  "type": "node",
+  "id": 204733711,
+  "lat": 44.7569069,
+  "lon": -72.0259540,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mount Pisgah Long Pond Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 204825268,
+  "lat": 44.7364204,
+  "lon": -72.0043230,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Haystack Mountain South Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 204825472,
+  "lat": 44.7565387,
+  "lon": -72.0178936,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Bald Mountain Long Pond Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 205269364,
+  "lat": 43.7793500,
+  "lon": -72.8550930,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Michigan Brook Road Trailhead",
+    "operator": "US Forest Service",
+    "website": "https://www.fs.usda.gov/recarea/gmfl/recarea/?recid=65011"
+  }
+},
+{
+  "type": "node",
+  "id": 205293799,
+  "lat": 43.5734250,
+  "lon": -73.4042337,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 205293898,
+  "lat": 43.5823712,
+  "lon": -73.4200810,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 285942981,
+  "lat": 44.5061300,
+  "lon": -73.2261350,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 420029188,
+  "lat": 44.4387353,
+  "lon": -72.6674877,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Stowe Pinnacle Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 427480811,
+  "lat": 44.5398130,
+  "lon": -72.5360795,
+  "tags": {
+    "highway": "trailhead",
+    "operator": "VT Dept. of Forests, Parks and Recreation",
+    "parking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 441400666,
+  "lat": 44.1418487,
+  "lon": -71.6809889,
+  "tags": {
+    "alt_name": "Falling Waters Trail",
+    "highway": "trailhead",
+    "name": "Old Bridal Path Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 617904939,
+  "lat": 44.5341175,
+  "lon": -72.8311234,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 617937631,
+  "lat": 44.1766378,
+  "lon": -72.9683617,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Jerusalem Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 618945893,
+  "lat": 44.7640051,
+  "lon": -72.5876094,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 1700136433,
+  "lat": 42.8587836,
+  "lon": -71.4623919,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Litchfield State Forest Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 1760543889,
+  "lat": 42.7600486,
+  "lon": -71.5940939,
+  "tags": {
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Silver Lake State Park Trailhead",
+    "operator": "State of NH"
+  }
+},
+{
+  "type": "node",
+  "id": 1980064654,
+  "lat": 43.6844796,
+  "lon": -72.2824028,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 1986106785,
+  "lat": 43.6631816,
+  "lon": -72.8325084,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Sherburne Pass Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 2016074338,
+  "lat": 44.7261522,
+  "lon": -73.2920774,
+  "tags": {
+    "information": "guidepost",
+    "name": "Historic Marker: Hyde Log Cabin",
+    "source": "http://historicsites.vermont.gov/markers/markers2.html",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2020833861,
+  "lat": 42.8898512,
+  "lon": -71.7109556,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 2291776977,
+  "lat": 44.5619594,
+  "lon": -73.1189650,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2508753565,
+  "lat": 44.7085534,
+  "lon": -72.0472023,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Herbert Hawkes Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 2524410752,
+  "lat": 43.6669752,
+  "lon": -72.3017568,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Boston Lot Lake"
+  }
+},
+{
+  "type": "node",
+  "id": 2552566777,
+  "lat": 44.7508647,
+  "lon": -72.0148821,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Haystack Mountain North Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 2983868122,
+  "lat": 44.2547204,
+  "lon": -71.5041292,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Sugarloaf Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 3035936393,
+  "lat": 42.8884410,
+  "lon": -71.4605008,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Moore's Fall Trailhead - St Francis"
+  }
+},
+{
+  "type": "node",
+  "id": 3163456904,
+  "lat": 43.6427251,
+  "lon": -72.2526961,
+  "tags": {
+    "addr:city": "Lebanon",
+    "addr:postcode": "03766",
+    "addr:state": "NH",
+    "addr:street": "Lebanon Mall",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3765468031,
+  "lat": 43.1583820,
+  "lon": -72.7977505,
+  "tags": {
+    "information": "guidepost",
+    "name": "North Trailhead, West River Trail",
+    "ref": "https://westrivertrail.files.wordpress.com/2012/10/uppersectiontrailmap.pdf",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3765468032,
+  "lat": 43.1570497,
+  "lon": -72.7983704,
+  "tags": {
+    "information": "guidepost",
+    "name": "South Trailhead, West River Trail",
+    "ref": "https://westrivertrail.files.wordpress.com/2012/10/uppersectiontrailmap.pdf",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3765468033,
+  "lat": 43.1920425,
+  "lon": -72.8152594,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "West River Trailhead",
+    "ref": "https://westrivertrail.files.wordpress.com/2012/10/uppersectiontrailmap.pdf",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3766047433,
+  "lat": 43.1095980,
+  "lon": -72.7752090,
+  "tags": {
+    "information": "guidepost",
+    "name": "West River Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3769286216,
+  "lat": 44.3240255,
+  "lon": -72.4793324,
+  "tags": {
+    "information": "guidepost",
+    "name": "Kiosk",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3769286217,
+  "lat": 44.3232632,
+  "lon": -72.4767838,
+  "tags": {
+    "information": "guidepost",
+    "name": "landmark",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3769286218,
+  "lat": 44.3237181,
+  "lon": -72.4764785,
+  "tags": {
+    "information": "guidepost",
+    "name": "landmark",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3769286219,
+  "lat": 44.3247350,
+  "lon": -72.4804481,
+  "tags": {
+    "information": "guidepost",
+    "name": "landmark",
+    "operator": "The Nature Concervancy",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3924595463,
+  "lat": 43.6662331,
+  "lon": -72.8493397,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 4242065797,
+  "lat": 43.8476269,
+  "lon": -73.0476146,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "mtb": "yes",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4242065798,
+  "lat": 43.8474663,
+  "lon": -73.0438993,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "mtb": "yes",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4242065799,
+  "lat": 43.8874973,
+  "lon": -73.0481561,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "mtb": "yes",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4242065800,
+  "lat": 43.8910146,
+  "lon": -73.0498323,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4328371007,
+  "lat": 43.6450600,
+  "lon": -72.2740730,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Nature Walk"
+  }
+},
+{
+  "type": "node",
+  "id": 4589778529,
+  "lat": 43.9410136,
+  "lon": -73.0306798,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "11",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4589778530,
+  "lat": 43.9386865,
+  "lon": -73.0294965,
+  "tags": {
+    "information": "guidepost",
+    "ref": "22",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4589778531,
+  "lat": 43.9388997,
+  "lon": -73.0273045,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "1",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4685743425,
+  "lat": 43.9353617,
+  "lon": -73.0299788,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "3",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4685743426,
+  "lat": 43.9410236,
+  "lon": -73.0369827,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "8",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4685743427,
+  "lat": 43.9391386,
+  "lon": -73.0347277,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "14",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4685743428,
+  "lat": 43.9400667,
+  "lon": -73.0334288,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "13",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4685743429,
+  "lat": 43.9430139,
+  "lon": -73.0334107,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "ref": "10",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4685743480,
+  "lat": 43.9453875,
+  "lon": -73.0361673,
+  "tags": {
+    "information": "guidepost",
+    "ref": "9",
+    "ski": "yes",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4744763134,
+  "lat": 44.8253695,
+  "lon": -71.8762783,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 5333390404,
+  "lat": 44.3050190,
+  "lon": -72.9076618,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Burrows Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 5467789205,
+  "lat": 44.5279545,
+  "lon": -73.2686905,
+  "tags": {
+    "information": "guidepost",
+    "name": "Burlington Wastewater Treatment Plant",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5471230339,
+  "lat": 44.5300678,
+  "lon": -73.2728036,
+  "tags": {
+    "information": "guidepost",
+    "name": "Mayes Landing",
+    "operator": "http://www.wvpd.org/",
+    "phone": "+1-802-863-5744",
+    "tourism": "information",
+    "website": "http://www.wvpd.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 5489238823,
+  "lat": 44.4991985,
+  "lon": -73.1577492,
+  "tags": {
+    "information": "guidepost",
+    "name": "Military Sign",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5511511893,
+  "lat": 44.4765316,
+  "lon": -73.1978318,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5517673543,
+  "lat": 44.4901771,
+  "lon": -73.1859787,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5578709522,
+  "lat": 44.6264681,
+  "lon": -73.2413929,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5578711685,
+  "lat": 44.6315076,
+  "lon": -73.2813174,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5591298457,
+  "lat": 44.3707355,
+  "lon": -73.2162581,
+  "tags": {
+    "information": "guidepost",
+    "name": "Shelburne Falls & Nature Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5774027757,
+  "lat": 43.9945527,
+  "lon": -72.8783594,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Clark Brook Trailhead",
+    "operator": "US Forest Service",
+    "website": "https://www.fs.usda.gov/recarea/gmfl/recarea/?recid=64923"
+  }
+},
+{
+  "type": "node",
+  "id": 5805618703,
+  "lat": 43.9614380,
+  "lon": -71.4979507,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Greeley Ledges Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 5805620822,
+  "lat": 43.9565403,
+  "lon": -71.5015480,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Snow's Mountain Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 5871116874,
+  "lat": 43.7374905,
+  "lon": -72.3383809,
+  "tags": {
+    "addr:city": "Norwich",
+    "addr:housenumber": "784",
+    "addr:postcode": "05055",
+    "addr:state": "VT",
+    "addr:street": "Beaver Meadow Road",
+    "highway": "trailhead",
+    "name": "Parcel 5 Trailhaed",
+    "ref:vcgi:esiteid": "451381"
+  }
+},
+{
+  "type": "node",
+  "id": 5941661164,
+  "lat": 44.5142092,
+  "lon": -73.2686293,
+  "tags": {
+    "information": "guidepost",
+    "name": "Star Farm Community Garden",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5966386396,
+  "lat": 44.6373934,
+  "lon": -73.1137600,
+  "tags": {
+    "information": "guidepost",
+    "name": "Milton Town",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6007609892,
+  "lat": 43.9579145,
+  "lon": -73.0113154,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Robert Frost Interpretive Area",
+    "operator": "United States Forest Service",
+    "tourism": "attraction",
+    "website": "https://www.fs.usda.gov/wps/portal/fsinternet/cs/recarea?ss=110920&navtype=BROWSEBYSUBJECT&cid=FSE_003738&navid=110240000000000&pnavid=110000000000000&recid=64941&actid=50&ttype=recarea&pname=Robert%20Frost%20Interpretive%20Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 6224883930,
+  "lat": 44.5825109,
+  "lon": -73.1912010,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6224883962,
+  "lat": 44.5895539,
+  "lon": -73.1897628,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6224883963,
+  "lat": 44.5890683,
+  "lon": -73.1898452,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6224883964,
+  "lat": 44.5823455,
+  "lon": -73.1916541,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6281073497,
+  "lat": 44.5525439,
+  "lon": -73.2320284,
+  "tags": {
+    "information": "guidepost",
+    "name": "Mallets Bay Access Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6327342878,
+  "lat": 44.5288226,
+  "lon": -73.2691868,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6335319308,
+  "lat": 44.4831429,
+  "lon": -73.2136074,
+  "tags": {
+    "information": "guidepost",
+    "name": "Elmwood Avenue Cemetery",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6340737651,
+  "lat": 44.4142273,
+  "lon": -73.1121892,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6340737652,
+  "lat": 44.4111344,
+  "lon": -73.1246346,
+  "tags": {
+    "information": "guidepost",
+    "name": "Sucker Brook Hollow Trail",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6340737658,
+  "lat": 44.4112394,
+  "lon": -73.1241382,
+  "tags": {
+    "addr:city": "Williston",
+    "addr:housenumber": "5035",
+    "addr:postcode": "05495",
+    "addr:state": "VT",
+    "addr:street": "Saint George Road",
+    "information": "guidepost",
+    "name": "Sucker Brook Hollow Trailhead",
+    "ref:vcgi:esiteid": "291082",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6340757088,
+  "lat": 44.4150555,
+  "lon": -73.1014773,
+  "tags": {
+    "information": "guidepost",
+    "name": "Five Tree Hill Country Park",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6352298095,
+  "lat": 44.4530081,
+  "lon": -73.1988755,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6539981290,
+  "lat": 44.8594597,
+  "lon": -73.0328209,
+  "tags": {
+    "highway": "trailhead",
+    "parking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6560567809,
+  "lat": 44.3694427,
+  "lon": -72.8793563,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Duxbury Window Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 6691034154,
+  "lat": 44.4841921,
+  "lon": -73.1705607,
+  "tags": {
+    "destination": "river put-in area",
+    "guidepost": "portage",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6703559317,
+  "lat": 44.4796568,
+  "lon": -73.1784544,
+  "tags": {
+    "information": "guidepost",
+    "name": "Centennial Woods",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6778518362,
+  "lat": 44.4977801,
+  "lon": -72.8881554,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6778597492,
+  "lat": 44.5028022,
+  "lon": -73.0305859,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6802581044,
+  "lat": 44.4982208,
+  "lon": -73.2075124,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6810511146,
+  "lat": 43.6999290,
+  "lon": -72.4103712,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Trailhead C"
+  }
+},
+{
+  "type": "node",
+  "id": 6810511273,
+  "lat": 43.6845804,
+  "lon": -72.4263758,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Trailhead B"
+  }
+},
+{
+  "type": "node",
+  "id": 6842555618,
+  "lat": 43.6758424,
+  "lon": -72.4187517,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Trailhead A"
+  }
+},
+{
+  "type": "node",
+  "id": 6854970063,
+  "lat": 43.9667928,
+  "lon": -71.5269414,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mount Tecumseh Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 6860069913,
+  "lat": 44.1706230,
+  "lon": -71.6837740,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7282372855,
+  "lat": 42.8734945,
+  "lon": -73.2231847,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7434215287,
+  "lat": 44.0264337,
+  "lon": -73.1792919,
+  "tags": {
+    "addr:city": "Middlebury",
+    "addr:country": "US",
+    "addr:housenumber": "134",
+    "addr:postcode": "05753",
+    "addr:state": "VT",
+    "addr:street": "Morgan Horse Farm Road",
+    "highway": "trailhead",
+    "ref:vcgi:esiteid": "285459"
+  }
+},
+{
+  "type": "node",
+  "id": 7434215288,
+  "lat": 44.0146324,
+  "lon": -73.1492152,
+  "tags": {
+    "addr:city": "Middlebury",
+    "addr:country": "US",
+    "addr:housenumber": "619",
+    "addr:postcode": "05753",
+    "addr:state": "VT",
+    "addr:street": "Seminary Street Extension",
+    "highway": "trailhead",
+    "ref:vcgi:esiteid": "154894"
+  }
+},
+{
+  "type": "node",
+  "id": 7434215289,
+  "lat": 44.0143912,
+  "lon": -73.1494877,
+  "tags": {
+    "addr:city": "Middlebury",
+    "addr:country": "US",
+    "addr:housenumber": "618",
+    "addr:postcode": "05753",
+    "addr:state": "VT",
+    "addr:street": "Seminary Street Extension",
+    "highway": "trailhead",
+    "ref:vcgi:esiteid": "154911"
+  }
+},
+{
+  "type": "node",
+  "id": 7434808885,
+  "lat": 43.9996312,
+  "lon": -72.9810140,
+  "tags": {
+    "addr:city": "Ripton",
+    "addr:country": "US",
+    "addr:housenumber": "3890",
+    "addr:postcode": "05766",
+    "addr:state": "VT",
+    "addr:street": "Natural Turnpike",
+    "highway": "trailhead",
+    "ref:vcgi:esiteid": "620432"
+  }
+},
+{
+  "type": "node",
+  "id": 7434808932,
+  "lat": 43.9922525,
+  "lon": -72.9657713,
+  "tags": {
+    "addr:city": "Ripton",
+    "addr:country": "US",
+    "addr:housenumber": "3622",
+    "addr:postcode": "05766",
+    "addr:state": "VT",
+    "addr:street": "Steam Mill Road",
+    "highway": "trailhead",
+    "name": "Skylight Pond Trailhead",
+    "ref:vcgi:esiteid": "450395"
+  }
+},
+{
+  "type": "node",
+  "id": 7434808947,
+  "lat": 43.9598607,
+  "lon": -72.9782349,
+  "tags": {
+    "addr:city": "Ripton",
+    "addr:country": "US",
+    "addr:housenumber": "1062",
+    "addr:postcode": "05766",
+    "addr:state": "VT",
+    "addr:street": "Steam Mill Road",
+    "description": "Burnt Hill Trailhead",
+    "highway": "trailhead",
+    "ref:vcgi:esiteid": "450392"
+  }
+},
+{
+  "type": "node",
+  "id": 7499437121,
+  "lat": 44.5507605,
+  "lon": -73.1249616,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Cochester Pond Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7529344310,
+  "lat": 43.8169825,
+  "lon": -73.4384219,
+  "tags": {
+    "description": "Cook Mountain is a 2.9 mile moderately trafficked loop trail located near Ticonderoga, New York, that features a lake and is rated as moderate. The trail offers a number of activity options and is accessible year-round.",
+    "ele": "106",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Cook Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7529396696,
+  "lat": 43.8428999,
+  "lon": -73.4154119,
+  "tags": {
+    "addr:city": "Ticonderoga",
+    "addr:housenumber": "72",
+    "addr:postcode": "12883",
+    "addr:state": "NY",
+    "addr:street": "Defiance Street",
+    "description": "Mount Defiance  is a 2.2 mile lightly trafficked out and back trail located near Ticonderoga, New York that offers the chance to see wildlife and is good for all skill levels. The trail is primarily used for hiking, trail running, and nature trips.",
+    "ele": "104",
+    "highway": "trailhead",
+    "name": "Mount Defiance Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7554817601,
+  "lat": 43.2405468,
+  "lon": -72.9983469,
+  "tags": {
+    "highway": "trailhead",
+    "name": "East Dorset Trailhead",
+    "operator": "US Forest Service",
+    "website": "https://www.fs.usda.gov/recarea/gmfl/recarea/?recid=82786"
+  }
+},
+{
+  "type": "node",
+  "id": 7557484425,
+  "lat": 43.8331797,
+  "lon": -72.1470113,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Chaffee Wildlife Sanctuary Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7589880281,
+  "lat": 43.7082059,
+  "lon": -71.6339559,
+  "tags": {
+    "addr:city": "Ashland",
+    "addr:postcode": "03217",
+    "addr:state": "NH",
+    "addr:street": "Highland St",
+    "amenity": "parking",
+    "highway": "trailhead",
+    "name": "Whitten Woods Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7616296764,
+  "lat": 44.0540498,
+  "lon": -72.1667943,
+  "tags": {
+    "access": "yes",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Wrights Mountain Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7678080231,
+  "lat": 44.4601030,
+  "lon": -73.2217884,
+  "tags": {
+    "information": "guidepost",
+    "name": "Beach Rules",
+    "operator": "Harbor Watch Beach Association",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7679674148,
+  "lat": 44.4984152,
+  "lon": -73.2453657,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Rock Point Trails",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7721111196,
+  "lat": 44.6247031,
+  "lon": -73.4086393,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7721111327,
+  "lat": 44.6252967,
+  "lon": -73.4254353,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7736584025,
+  "lat": 44.2863431,
+  "lon": -72.2648608,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Groton Nature Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 7737869521,
+  "lat": 44.7461232,
+  "lon": -72.0496503,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mount Pisgah North Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 7737869623,
+  "lat": 44.7163988,
+  "lon": -72.0307702,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7737869719,
+  "lat": 44.7656380,
+  "lon": -72.0841943,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Paul Moffat Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 7740532068,
+  "lat": 42.7487512,
+  "lon": -73.1875716,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "barrier": "block",
+    "capacity": "5",
+    "fee": "no",
+    "highway": "trailhead",
+    "information": "board",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7740609876,
+  "lat": 42.7446577,
+  "lon": -73.1876278,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Broad Brook Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7741675035,
+  "lat": 42.7386170,
+  "lon": -73.2076403,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Williamstown Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7752477999,
+  "lat": 44.3151934,
+  "lon": -72.2902724,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Owlshead Trail",
+    "operator": "Groton State Forest"
+  }
+},
+{
+  "type": "node",
+  "id": 7807184119,
+  "lat": 43.8981297,
+  "lon": -73.0505122,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7807184125,
+  "lat": 43.8978652,
+  "lon": -73.0493340,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7807184126,
+  "lat": 43.8971125,
+  "lon": -73.0498847,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7807184127,
+  "lat": 43.8968274,
+  "lon": -73.0495052,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7807184140,
+  "lat": 43.8950731,
+  "lon": -73.0501375,
+  "tags": {
+    "description": "Water",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7816461344,
+  "lat": 42.7483408,
+  "lon": -73.1909289,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mountain Meadow Preserve Vermont Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7818421740,
+  "lat": 43.7381867,
+  "lon": -72.1080738,
+  "tags": {
+    "highway": "trailhead",
+    "name": "The Dismal at Pressey Brook Conservation Area",
+    "operator": "Upper Valley Land Trust"
+  }
+},
+{
+  "type": "node",
+  "id": 7827964142,
+  "lat": 43.6938711,
+  "lon": -73.2173990,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7828046189,
+  "lat": 43.6901704,
+  "lon": -73.2181587,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 7828046195,
+  "lat": 43.6974094,
+  "lon": -73.2209826,
+  "tags": {
+    "highway": "trailhead",
+    "name": "High Pond Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 7928722353,
+  "lat": 42.7621747,
+  "lon": -71.5721617,
+  "tags": {
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Baxter Road Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 7945752184,
+  "lat": 44.7741113,
+  "lon": -72.5532582,
+  "tags": {
+    "information": "guidepost",
+    "name": "Belvidere Saddle",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7964936891,
+  "lat": 44.3750987,
+  "lon": -72.8770619,
+  "tags": {
+    "information": "guidepost",
+    "name": "Bolton Potholes Information",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7965123179,
+  "lat": 44.3867990,
+  "lon": -72.8741201,
+  "tags": {
+    "information": "guidepost",
+    "name": "Bolton Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8096785097,
+  "lat": 44.3305580,
+  "lon": -72.5121516,
+  "tags": {
+    "access": "yes",
+    "highway": "trailhead",
+    "operator": "East Montpelier Trails"
+  }
+},
+{
+  "type": "node",
+  "id": 8140114775,
+  "lat": 44.3602003,
+  "lon": -71.4880444,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Owl's Head Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 8265525022,
+  "lat": 44.5069961,
+  "lon": -73.0577378,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mathieu Town Forest"
+  }
+},
+{
+  "type": "node",
+  "id": 8307448888,
+  "lat": 43.6805051,
+  "lon": -72.7822183,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Thundering Brook Falls Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 8312198069,
+  "lat": 43.6855427,
+  "lon": -73.1428286,
+  "tags": {
+    "direction": "130",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Taconic Mountains Ramble State Park",
+    "opening_hours": "10:00-sunset",
+    "operator": "Vermont Department of Forests, Parks and Recreation",
+    "tourism": "information",
+    "website": "https://vtstateparks.com/taconic.html"
+  }
+},
+{
+  "type": "node",
+  "id": 8312198092,
+  "lat": 43.6847734,
+  "lon": -73.1425367,
+  "tags": {
+    "description": "Japanese Garden forward\nSprings trail right",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8329502930,
+  "lat": 43.6809931,
+  "lon": -73.1395562,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8336414336,
+  "lat": 43.5990361,
+  "lon": -73.1850072,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8379927841,
+  "lat": 44.5295809,
+  "lon": -72.8418412,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Underhill Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 8380517979,
+  "lat": 43.7894551,
+  "lon": -72.3428573,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Firetower Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 8413638416,
+  "lat": 44.5325745,
+  "lon": -73.0955564,
+  "tags": {
+    "highway": "trailhead",
+    "information": "map",
+    "name": "Indian Brook Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8413705031,
+  "lat": 44.5056045,
+  "lon": -72.8472076,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Stevensville Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8413706963,
+  "lat": 44.6355428,
+  "lon": -73.0500912,
+  "tags": {
+    "addr:city": "Milton",
+    "addr:housenumber": "599",
+    "addr:state": "VT",
+    "addr:street": "Westford Road",
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Milton Town Forest Trailhead",
+    "ref:vcgi:esiteid": "344993",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8413749545,
+  "lat": 44.6712535,
+  "lon": -73.2014470,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Eagle Mountain Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8413749546,
+  "lat": 44.6664634,
+  "lon": -73.2019331,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Cold Spring Road Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 8413761112,
+  "lat": 44.5331990,
+  "lon": -72.7864429,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Barnes Camp Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8413841184,
+  "lat": 44.5488748,
+  "lon": -72.7946994,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Hell Brook Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8413841233,
+  "lat": 44.5564123,
+  "lon": -72.7942944,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Sterling Pond Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8419661301,
+  "lat": 44.5470054,
+  "lon": -73.1581628,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Village Park",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8421287104,
+  "lat": 44.4733352,
+  "lon": -72.8099672,
+  "tags": {
+    "highway": "trailhead",
+    "information": "guidepost",
+    "name": "Lake Mansfield Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8421287570,
+  "lat": 44.4701326,
+  "lon": -72.7989922,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 8423799786,
+  "lat": 44.4026659,
+  "lon": -72.6756012,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Waterbury Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8446056827,
+  "lat": 43.9290940,
+  "lon": -72.9612531,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8446056835,
+  "lat": 43.9333639,
+  "lon": -72.9556455,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8484511360,
+  "lat": 44.5014991,
+  "lon": -73.1453459,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Woodside Natural Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8519588938,
+  "lat": 44.5302244,
+  "lon": -73.0975087,
+  "tags": {
+    "highway": "trailhead",
+    "information": "map",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8639238048,
+  "lat": 44.4945529,
+  "lon": -73.1605996,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Saint Michael's College Natural Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8642035777,
+  "lat": 44.5012683,
+  "lon": -73.1465472,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Saint Michael's College Natural Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8770826156,
+  "lat": 44.5280072,
+  "lon": -73.2690172,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Derway Cove | Derway Island Natural Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8807440772,
+  "lat": 42.8637297,
+  "lon": -72.1105559,
+  "tags": {
+    "information": "guidepost",
+    "name": "Jim’s Junction",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8807487046,
+  "lat": 42.8629984,
+  "lon": -72.1194114,
+  "tags": {
+    "description": "painting on the ground",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8810390835,
+  "lat": 42.9582275,
+  "lon": -72.6279330,
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Deer Run Nature Preserve",
+    "operator": "Green Mountain Conservancy",
+    "parking": "surface"
+  }
+},
+{
+  "type": "node",
+  "id": 8812951293,
+  "lat": 42.8529417,
+  "lon": -72.5486536,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Wantastiquet Mountain Trailhead",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8812951294,
+  "lat": 42.8647243,
+  "lon": -72.5180154,
+  "tags": {
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Madame Sherri Forest",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8945536402,
+  "lat": 43.5612379,
+  "lon": -72.2041867,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8991670918,
+  "lat": 44.7182902,
+  "lon": -72.1006064,
+  "tags": {
+    "highway": "trailhead",
+    "information": "guidepost",
+    "name": "Moose Mountain Trail",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8991671173,
+  "lat": 44.7204022,
+  "lon": -72.0998419,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Wheeler Mountain Trail",
+    "operator": "Vermont Department of Forests, Parks and Recreation",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 8999998180,
+  "lat": 43.5212340,
+  "lon": -72.9253551,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Clarendon Gorge Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9106106296,
+  "lat": 44.9444319,
+  "lon": -73.1512925,
+  "tags": {
+    "highway": "trailhead",
+    "parking": "yes",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9109075296,
+  "lat": 43.6384446,
+  "lon": -72.5533835,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9125182533,
+  "lat": 44.7107909,
+  "lon": -72.0238151,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Mount Pisgah South Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 9125234444,
+  "lat": 44.7900485,
+  "lon": -71.9817312,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Bald Mountain Mad Brook Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 9126830348,
+  "lat": 44.6771653,
+  "lon": -72.1581892,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9127917132,
+  "lat": 44.9957595,
+  "lon": -71.7181350,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9128280323,
+  "lat": 44.9926810,
+  "lon": -71.9370735,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9152673905,
+  "lat": 44.2034961,
+  "lon": -71.6810691,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Skookumchuck Trailhead",
+    "operator": "United States Forest Service",
+    "operator:short": "USFS",
+    "operator:type": "public",
+    "operator:wikidata": "Q1891156"
+  }
+},
+{
+  "type": "node",
+  "id": 9170877799,
+  "lat": 43.9351068,
+  "lon": -72.9015096,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Texas Falls Recreation Area Trailhead",
+    "operator": "US Forest Service",
+    "website": "https://www.fs.usda.gov/recarea/gmfl/recarea/?recid=64953"
+  }
+},
+{
+  "type": "node",
+  "id": 9249602339,
+  "lat": 44.4935262,
+  "lon": -73.0366651,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9249602340,
+  "lat": 44.4940097,
+  "lon": -73.0319317,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9273193866,
+  "lat": 44.6298768,
+  "lon": -73.0613420,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9273193867,
+  "lat": 44.6301139,
+  "lon": -73.0594931,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9273193868,
+  "lat": 44.6321510,
+  "lon": -73.0575974,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9273193869,
+  "lat": 44.6316652,
+  "lon": -73.0579931,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9281026680,
+  "lat": 43.9932332,
+  "lon": -71.6672255,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9330749897,
+  "lat": 44.3205296,
+  "lon": -71.5256726,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Cherry Mountain Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9336067699,
+  "lat": 44.4296609,
+  "lon": -72.8968305,
+  "tags": {
+    "addr:city": "Jericho",
+    "addr:housenumber": "3643",
+    "addr:postcode": "05465",
+    "addr:state": "VT",
+    "addr:street": "Notch Road",
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Preston Pond Loop Trailhead",
+    "operator": "Town of Bolton",
+    "ref:vcgi:esiteid": "336070",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9569474773,
+  "lat": 44.6175699,
+  "lon": -73.4236046,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9780121698,
+  "lat": 44.3720478,
+  "lon": -72.6400438,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Middlesex Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 9874559900,
+  "lat": 43.9080700,
+  "lon": -73.0631805,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9874559901,
+  "lat": 43.9051941,
+  "lon": -73.0649364,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9895686666,
+  "lat": 43.9057920,
+  "lon": -73.0624399,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9895686667,
+  "lat": 43.9062111,
+  "lon": -73.0614753,
+  "tags": {
+    "information": "guidepost",
+    "operator": "USFS",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9895686668,
+  "lat": 43.9064210,
+  "lon": -73.0618342,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "operator": "USFS",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9895686669,
+  "lat": 43.9063918,
+  "lon": -73.0619103,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "operator": "USFS",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9987272277,
+  "lat": 43.9655056,
+  "lon": -71.5249518,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Pipeline Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 9987272300,
+  "lat": 43.9655279,
+  "lon": -71.5249652,
+  "tags": {
+    "information": "guidepost",
+    "name": "Pipeline Trail",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9988265740,
+  "lat": 43.9661937,
+  "lon": -71.5165292,
+  "tags": {
+    "information": "guidepost",
+    "ref": "Trail Junction 37",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9988265764,
+  "lat": 43.9620268,
+  "lon": -71.5160406,
+  "tags": {
+    "information": "guidepost",
+    "ref": "Trail Junction 63",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9992686117,
+  "lat": 43.9605715,
+  "lon": -71.5091946,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Cascade Path"
+  }
+},
+{
+  "type": "node",
+  "id": 9993906346,
+  "lat": 43.9601886,
+  "lon": -71.5037284,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Snow's Mountain Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 10161948864,
+  "lat": 44.1796312,
+  "lon": -72.9303052,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10188959874,
+  "lat": 44.9493285,
+  "lon": -71.8445112,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Gore Mountain Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 10231263881,
+  "lat": 44.8981209,
+  "lon": -71.7863967,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Gore Mountain East Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 10231263888,
+  "lat": 44.9101105,
+  "lon": -71.8751689,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Unknown Pond Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 10557325971,
+  "lat": 43.0213073,
+  "lon": -73.3713850,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Cambridge",
+    "addr:housenumber": "15",
+    "addr:postcode": "12816",
+    "addr:state": "NY",
+    "addr:street": "Rockside Drive",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Cambridge Community Forest",
+    "operator": "Agricultural Stewardship Association"
+  }
+},
+{
+  "type": "node",
+  "id": 10731922869,
+  "lat": 42.8796419,
+  "lon": -72.9455581,
+  "tags": {
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Lind Land Trailhead",
+    "parking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10735454108,
+  "lat": 42.9123174,
+  "lon": -72.9517816,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 10825646613,
+  "lat": 43.7531839,
+  "lon": -71.6945848,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 10825646629,
+  "lat": 43.7524472,
+  "lon": -71.6923902,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 10971494078,
+  "lat": 43.8055705,
+  "lon": -72.2602314,
+  "tags": {
+    "guidepost": "destination",
+    "information": "guidepost",
+    "name": "Area 1",
+    "operator": "Union Village Dam Recreation Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10971494079,
+  "lat": 43.8130020,
+  "lon": -72.2582966,
+  "tags": {
+    "guidepost": "destination",
+    "information": "guidepost",
+    "name": "Area 2",
+    "operator": "Union Village Dam Recreation Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10971494086,
+  "lat": 43.8153684,
+  "lon": -72.2547972,
+  "tags": {
+    "guidepost": "destination",
+    "information": "guidepost",
+    "name": "The Chutes",
+    "operator": "Union Village Dam Recreation Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11072214461,
+  "lat": 44.5519274,
+  "lon": -73.1401424,
+  "tags": {
+    "board_type": "geography",
+    "highway": "trailhead",
+    "information": "board",
+    "name": "Wolcott Family Natural Area",
+    "operator": "Winooski Valley Park District",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11125408562,
+  "lat": 44.3632444,
+  "lon": -73.3896043,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11128372154,
+  "lat": 42.8389555,
+  "lon": -72.7326608,
+  "tags": {
+    "addr:city": "Marlboro",
+    "addr:housenumber": "2472",
+    "addr:postcode": "05344",
+    "addr:state": "VT",
+    "addr:street": "South Road",
+    "highway": "trailhead",
+    "name": "Marlboro Nordic Ski Club Trail Head",
+    "operator": "Marlboro Nordic Ski Club"
+  }
+},
+{
+  "type": "node",
+  "id": 11133052029,
+  "lat": 44.1611962,
+  "lon": -71.6816707,
+  "tags": {
+    "access": "yes",
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11248539138,
+  "lat": 42.9002440,
+  "lon": -71.8750287,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Wapack Trail"
+  }
+},
+{
+  "type": "node",
+  "id": 11383949814,
+  "lat": 44.8275028,
+  "lon": -73.0782674,
+  "tags": {
+    "access": "yes",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Missisquoi Valley Rail Trail St. Albans Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11383949819,
+  "lat": 44.9014471,
+  "lon": -72.9474122,
+  "tags": {
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Sheldon Junction Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11383949824,
+  "lat": 44.9094478,
+  "lon": -72.9045933,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11384000208,
+  "lat": 44.6490045,
+  "lon": -72.8270544,
+  "tags": {
+    "fee": "no",
+    "highway": "trailhead",
+    "parking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11457255764,
+  "lat": 42.7732742,
+  "lon": -72.2076099,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Widow Gage Town Trails"
+  }
+},
+{
+  "type": "node",
+  "id": 11574007513,
+  "lat": 44.9724250,
+  "lon": -73.1679259,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Macs Bend Trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11574007645,
+  "lat": 44.9541346,
+  "lon": -73.2051756,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 11830000921,
+  "lat": 43.5896732,
+  "lon": -72.9107939,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Trailhead Bald Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11936023305,
+  "lat": 44.4240771,
+  "lon": -72.9134723,
+  "tags": {
+    "addr:city": "Jericho",
+    "addr:housenumber": "3638",
+    "addr:postcode": "05465",
+    "addr:state": "VT",
+    "addr:street": "Stage Road",
+    "description": "Preston Pond Conservation Area trailhead",
+    "highway": "trailhead",
+    "operator": "Town of Bolton",
+    "ref:vcgi:esiteid": "454933"
+  }
+},
+{
+  "type": "node",
+  "id": 11937998366,
+  "lat": 44.4216100,
+  "lon": -72.9036795,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11937998367,
+  "lat": 44.4214381,
+  "lon": -72.9078859,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11937998368,
+  "lat": 44.4264078,
+  "lon": -72.9092599,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11938069869,
+  "lat": 44.4301695,
+  "lon": -72.9065381,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11938069870,
+  "lat": 44.4313120,
+  "lon": -72.9036641,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11938069871,
+  "lat": 44.4290624,
+  "lon": -72.9019448,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11938069872,
+  "lat": 44.4264942,
+  "lon": -72.9017349,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11938069873,
+  "lat": 44.4260230,
+  "lon": -72.9008485,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11946062809,
+  "lat": 44.1701709,
+  "lon": -71.6867895,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11987907728,
+  "lat": 42.7604613,
+  "lon": -71.5909998,
+  "tags": {
+    "description": "Trailhead entrance to the Hollis town forest, Off road parking for 2-3 cars maximum. DO NOT BLOCK GATE",
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Patch Road Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 11987929193,
+  "lat": 42.7742869,
+  "lon": -71.5814868,
+  "tags": {
+    "description": "Access to Dunklee pond area and boat launch (Electric motors only) Get the key for boats at the Police station. Parking off road for 2 cars, otherwise you must get the key at the police station. DO NOT BLOCK GATE",
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Dunklee Pond Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 11987932084,
+  "lat": 42.7668414,
+  "lon": -71.5590078,
+  "tags": {
+    "description": "2-3 car parking for entry into the Hollis town forest",
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Wheeler Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 11987941394,
+  "lat": 42.7790516,
+  "lon": -71.5665768,
+  "tags": {
+    "description": "Very small parking area off road for the access to the Hollis Town forest trails. This parking area can hold a max of 3-4 cars",
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Walker Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 11987994000,
+  "lat": 42.7560951,
+  "lon": -71.5864539,
+  "tags": {
+    "description": "Access to the Hollis Town Forest. Limited parking for 3-4 cars. no Horse trailer parking",
+    "highway": "trailhead",
+    "maintained": "Hollis Trails Committee",
+    "name": "Long Hill Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 11988001841,
+  "lat": 42.7720626,
+  "lon": -71.5962745,
+  "tags": {
+    "access": "yes",
+    "description": "Entrance to Woodmont Orchard trails, Please STAY ON MARKED TRAILS, this is an active farmland with FDA food safety rules in place.",
+    "highway": "trailhead",
+    "name": "Woodmont Orchard Trailhead",
+    "operator": "Town Of Hollis, Hollis Conservation Commission, Hollis Trails Committee"
+  }
+},
+{
+  "type": "node",
+  "id": 11988186391,
+  "lat": 42.7413698,
+  "lon": -71.5507948,
+  "tags": {
+    "description": "Parking for 2-3 cars",
+    "highway": "trailhead",
+    "name": "Flint Brook Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 11988350577,
+  "lat": 42.7691949,
+  "lon": -71.5382761,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Gelazauskas Preserve Trailhead",
+    "operator": "Town of Hollis"
+  }
+},
+{
+  "type": "node",
+  "id": 12050514663,
+  "lat": 44.4887898,
+  "lon": -73.1689299,
+  "tags": {
+    "guidepost": "portage",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12065129179,
+  "lat": 44.4950131,
+  "lon": -73.2060989,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12108536882,
+  "lat": 43.6938042,
+  "lon": -72.2988946,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 12162363309,
+  "lat": 43.4324767,
+  "lon": -72.7618319,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 12270030604,
+  "lat": 42.8352261,
+  "lon": -71.4738966,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Parker Park Trail Head"
+  }
+},
+{
+  "type": "node",
+  "id": 12339880808,
+  "lat": 44.3675139,
+  "lon": -73.3865187,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 12882397439,
+  "lat": 44.4699201,
+  "lon": -72.6887831,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 12957070487,
+  "lat": 43.6564113,
+  "lon": -71.4990965,
+  "tags": {
+    "information": "guidepost",
+    "operator": "Mill Falls Resort Collection at the Lake",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12957250105,
+  "lat": 43.6554754,
+  "lon": -71.4981336,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13395414645,
+  "lat": 43.5918556,
+  "lon": -71.6275293,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Spectacle Pond Cartop Access"
+  }
+},
+{
+  "type": "node",
+  "id": 13584843618,
+  "lat": 44.4742752,
+  "lon": -73.1371815,
+  "tags": {
+    "information": "guidepost",
+    "name": "Muddy Brook Recreation Area",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13795325146,
+  "lat": 43.5595859,
+  "lon": -71.5912813,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 13796708325,
+  "lat": 43.5540871,
+  "lon": -71.5890646,
+  "tags": {
+    "highway": "trailhead",
+    "name": "This is My Song (Blue) 1mi"
+  }
+},
+{
+  "type": "node",
+  "id": 13796890935,
+  "lat": 43.5434217,
+  "lon": -71.5794965,
+  "tags": {
+    "highway": "trailhead",
+    "name": "Wayne Elliott (Purple) 0.6mi"
+  }
+},
+{
+  "type": "node",
+  "id": 13876182818,
+  "lat": 43.2323173,
+  "lon": -71.6477991,
+  "tags": {
+    "highway": "trailhead"
+  }
+},
+{
+  "type": "node",
+  "id": 14044661882,
+  "lat": 44.5392396,
+  "lon": -72.5394052,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14044661891,
+  "lat": 44.5267678,
+  "lon": -72.5460046,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14044661899,
+  "lat": 44.5355956,
+  "lon": -72.5396328,
+  "tags": {
+    "information": "guidepost",
+    "inscription": "Fire Tower Trail ->",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14266161401,
+  "lat": 43.1372844,
+  "lon": -73.0371942,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14492615451,
+  "lat": 44.4732066,
+  "lon": -72.6949699,
+  "tags": {
+    "highway": "trailhead"
+  }
+}
+
+  ]
+}

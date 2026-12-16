@@ -1,0 +1,40 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T04:36:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 1610352,
+  "center": {
+    "lat": 43.4524361,
+    "lon": -72.7965895
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "name": "Green Mountain National Forest",
+    "name:es": "Bosque nacional Green Mountain",
+    "operator": "United States Forest Service",
+    "operator:short": "USFS",
+    "operator:type": "public",
+    "operator:wikidata": "Q1891156",
+    "operator:wikipedia": "en:United States Forest Service",
+    "ownership": "national",
+    "protect_class": "6",
+    "protected": "perpetuity",
+    "protected_area": "forest_reserve",
+    "protection_title": "National Forest",
+    "ref:US:USFS:proclaimed_forest_number": "09-20",
+    "type": "boundary",
+    "wikidata": "Q3079131",
+    "wikipedia": "en:Green Mountain National Forest"
+  }
+}
+
+  ]
+}

@@ -3,7 +3,7 @@
 **Berkeley ML AI Capstone**
 
 - **Module 20.1 baseline notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
-- **Phase 2 (post-20.1) progress:** Zillow home values merged into the panel — see [Phase 2 section](#phase-2-enrichment-zillow-home-values) below. Still in progress; OSM town attractions and operating-cost data to follow.
+- **Phase 2 progress:** Zillow home values ([Phase 2a](#phase-2-enrichment-zillow-home-values)) and OpenStreetMap town-attraction features ([Phase 2b](#phase-2b-openstreetmap-town-attraction-features)) merged into the panel. Still in progress; operating-cost data (property tax, lodging tax, mortgage rates) to follow.
 
 ## Research question
 Can a model built only on public data accurately predict the revenue and return of a short-term rental in rural central Vermont — using Hancock, VT as a case study — and do its predictions hold up in other rural areas with similar characteristics?
@@ -101,6 +101,50 @@ The scatter of ZHVI vs. estimated annual revenue shows the same pattern from ano
 - `Median Revenue` is the median across active listings in that town-month. A specific property can earn above or below it depending on size, bedrooms, amenities, and photos — exactly the heterogeneity the Module 24 ensemble work and OSM amenity features are meant to capture.
 - Small-town medians are noisy; the 12.6% Hancock figure averages 20 months of data but each month's reading has wide confidence intervals.
 
+## Phase 2b: OpenStreetMap town-attraction features
+
+Phase 2a confirmed Hancock sits at the top of Vermont yields but did not explain **why**. Phase 2b layers in town-level attraction features from OpenStreetMap and simple weekend-trip drive-time proxies.
+
+**Data added**
+
+| File | Rows | Source | Grain |
+|---|---|---|---|
+| `data/clean/vt_town_centroids.csv` | 255 | US Census 2020 Gazetteer (cousubs, state 50) | One row per VT town-level civil subdivision with lat/lon |
+| `data/raw/osm/overpass_*.json` | — | OpenStreetMap via Overpass API | Raw OSM responses for ski resorts, named water bodies, trailheads/guideposts, Green Mountain NF |
+| `data/clean/vt_town_features.csv` | 251 | derived | Per-town feature table |
+
+`scripts/fetch_osm.py` is idempotent — it caches Overpass responses so re-running doesn't hammer the API. Pass `--refresh` to force a re-fetch.
+
+**Features engineered per town**
+
+| Feature | Meaning |
+|---|---|
+| `dist_ski_km`, `n_ski_25km` | Distance to nearest ski area, count within 25 km |
+| `dist_lake_km`, `n_lakes_25km` | Distance to nearest named water body, count within 25 km |
+| `n_trailheads_15km` | Trailheads / information guideposts within 15 km |
+| `dist_boston_km`, `dist_nyc_km`, `dist_montreal_km` | Great-circle distance to the three major weekend-trip origin cities |
+
+**What enrichment does to the model**
+
+Rerunning the same Ridge pipeline on the ZHVI-matched 15,476-row subset, adding feature blocks one at a time:
+
+| Feature set | RMSE (log) | R² (log) | MAE ($) | MAPE (%) |
+|---|---|---|---|---|
+| Baseline (20.1 features, no ZHVI, no OSM) | 0.792 | 0.232 | $858 | 136.4 |
+| + Zillow `log_zhvi` | 0.784 | 0.248 | $845 | 129.8 |
+| + OSM attractions only | 0.785 | 0.246 | $850 | 129.7 |
+| **+ ZHVI + OSM (full enriched)** | **0.779** | **0.257** | **$840** | **126.0** |
+
+![Phase 2 enrichment Ridge comparison](images/enriched_model_comparison.png)
+
+**Top coefficients in the enriched model**
+
+Seasonality still dominates (foliage +49.5%, mud season −43.9%, summer +44.9%). After that, the newly added features that actually survive regularization are the three **drive-time features to Boston, Montreal, and NYC** (each about −14% to −17% per standard deviation further out) and **`log_zhvi`** (+16%) — not the individual ski or lake counts. Individual amenity counts regularize toward zero, which is the honest signal that **it is the composite of being close to a major Northeast city** *and* **having a cluster of attractions** that drives revenue, not any single amenity on its own. That is the kind of non-linear interaction a Ridge model can't express — exactly the gap ensemble models in Module 24 are meant to close.
+
+**Why Hancock still looks great**
+
+Hancock's OSM features: 4.2 km to the nearest ski area, 3 ski areas within 25 km, 34 trailheads within 15 km, 229 km (≈3.5 hr) from Boston, 185 km (≈3 hr) from Montreal. Dense attractions, within weekend-trip range of two major cities, inside Green Mountain National Forest — a textbook rural-STR profile — paired with a ZHVI of only $233K. The combination is what makes its 12.6% gross yield reproducible rather than a fluke.
+
 ## Repository structure
 ```
 ├── README.md                      (this file)
@@ -108,9 +152,10 @@ The scatter of ZHVI vs. estimated annual revenue shows the same pattern from ano
 ├── notebooks/
 │   └── capstone_eda.ipynb         (Module 20.1 EDA + baseline Ridge, executed with outputs)
 ├── scripts/
-│   └── fetch_zillow.py            (Phase 2: downloads Zillow ZHVI+ZORI, filters to Vermont)
+│   ├── fetch_zillow.py            (Phase 2a: Zillow ZHVI+ZORI download + VT filter)
+│   └── fetch_osm.py               (Phase 2b: Overpass API + per-town feature engineering)
 ├── data/
-│   ├── raw/                       (VHFA .twbx, Zillow raw CSVs — raw CSVs gitignored)
+│   ├── raw/                       (VHFA .twbx, Zillow raw CSVs, OSM JSON — raw CSVs/.hyper gitignored)
 │   └── clean/                     (CSVs ready for the notebooks)
 ├── images/                        (PNGs the notebooks write, referenced above)
 └── archive/
