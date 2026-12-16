@@ -1,0 +1,21 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+hyperd.log
+
+# Keep the source .twbx and extracted-CSV outputs needed to re-run the notebook,
+# but exclude the bulky Hyper-extract directory (rebuildable from the .twbx)
+data/raw/twbx_extracted/
+
+# The original Tableau crosstab download — single-month, redundant with data/clean
+data/raw/str_by_town*.csv
+
+# Prior Module-11 used-car CSV: too large for a plain GitHub push
+archive/module_11/vehicles.csv
+
+# Claude's local project metadata
+.claude/

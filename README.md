@@ -1,0 +1,87 @@
+# Public-Data Short-Term Rental Investment Model
+
+**Berkeley ML AI Capstone — Module 20.1: Initial Report and EDA**
+
+**Notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
+
+## Research question
+Can a model built only on public data accurately predict the revenue and return of a short-term rental in rural central Vermont — using Hancock, VT as a case study — and do its predictions hold up in other rural areas with similar characteristics?
+
+## Why this matters
+Buying a rental property is one of the largest financial decisions most people make, and in rural Vermont it is largely guesswork. Paid tools like AirDNA cost hundreds of dollars a year and are weakest in small towns where there are few rentals to compare. Buyers end up trusting sellers' optimistic projections or their own instincts, so overpaying can mean years of negative cash flow while real opportunities stay hidden. A free, transparent tool that reports a realistic revenue range instead of a single number helps ordinary buyers avoid overpaying and spot good deals, and helps lenders and small towns read the same economics the same way.
+
+## Data
+Vermont short-term rental data from the **Vermont Housing Finance Agency** (VHFA, `housingdata.org`), sourced via AirDNA and published through a Tableau Public workbook titled *STR Snapshot*. This notebook reads the Hyper extract bundled inside the downloaded `.twbx` (the uncompressed CSV in the Tableau toolbar is a single-month crosstab; the Hyper extract has the full panel).
+
+Three tables in `data/clean/`:
+
+| File | Rows | Cols | Grain |
+|---|---|---|---|
+| `vhfa_sheet1.csv` | 20,604 | 16 | Town × reporting month — median revenue, avg occupancy, avg bedrooms, active listings, reservations |
+| `vhfa_reserved_only.csv` | 20,281 | 13 | Same panel, reserved listings only (sanity check) |
+| `vhfa_str_to_all_homes_by_town.csv` | 265 | 26 | Town housing stock, STR counts by year, STR share of all homes |
+
+Coverage is January 2018 through September 2026 across 202 Vermont towns (including **Hancock, with 105 months of its own data**). Inside Airbnb does not publish Vermont listings in its free dataset — verified against the city list at `insideairbnb.com/get-the-data/` — so VHFA is the best free Vermont-specific source.
+
+## Approach
+- **Target:** `log1p(Median Revenue)` per town-month. Log-dollar scale is the natural one for a tool whose users read percentages ("this town runs 30% above the state median").
+- **Features:** `log_listings`, `Avg Bedrooms`, `str_share_2025`, `str_growth_2019_2025`, `seasonal_share`, `year`, `County`, and a `season` bin (`winter_ski`, `mud_season`, `summer`, `foliage`, `shoulder`) that matches how Vermont STR demand actually moves. `Avg Occupancy Rate` is deliberately **excluded** — a buyer does not know future occupancy, and using it as a feature would leak the answer and inflate apparent accuracy.
+- **Pipeline:** `StandardScaler` on the numeric block, `OneHotEncoder` on the categorical block, Ridge on top.
+- **Tuning:** 5-fold cross-validated grid search on `alpha` over a log grid.
+- **Split:** 80 / 20 random split, seeded. Time-based and geographic holdouts are deferred to Module 24.
+- **Evaluation metric:** RMSE on log-revenue is the primary metric (it penalizes multiplicative error on a target that spans $0 to $35,000/month, so a baseline that predicts the right order of magnitude everywhere beats one that nails ski towns and misses rural towns in the same direction). MAE and MAPE in dollars are reported for the business-facing story.
+
+## Results
+
+| Model | RMSE (log) | R² (log) | MAE ($) | MAPE (%) |
+|---|---|---|---|---|
+| Mean baseline | 2.07 | 0.00 | $1,159 | 123.4 |
+| Linear regression | 1.88 | 0.175 | $981 | 87.9 |
+| **Ridge (CV-tuned, α=10)** | **1.88** | **0.175** | **$981** | **87.9** |
+
+The Ridge baseline moves R² on log-revenue from zero to **0.175** and cuts the typical dollar error by about **15%** relative to always predicting the mean. Ridge and plain Linear regression perform the same at this feature count — with only 8 numeric features and 20 one-hot columns, regularization has little to do, which is a planned signal to escalate to ensemble models in Module 24. 88% MAPE is high but expected for a dataset where many small-town months have reported median revenues of a few hundred dollars (a $100 error on a $200 reading is a 50% MAPE even when the model is in the right neighborhood).
+
+## Key findings
+
+1. **Season is the biggest mover.** Mud season (Apr–May) sits about **74% below** the Vermont baseline town-month; foliage (Sep–Oct) sits about **135% above**; summer (Jun–Aug) about **98% above**. No other single feature comes close. This matches the four-season Vermont demand shape and tells investors the headline annual number is the wrong summary — monthly cash flow is seasonal by construction. See [`images/seasonality.png`](images/seasonality.png).
+2. **County fixed effects matter a lot.** Chittenden +54%, Lamoille +37%, Bennington +43%, Addison +26% versus Grand Isle −57%, Franklin −55%, Essex −43%. Which half of the state a listing is in is already a reliable prior before any property-level detail. See [`images/correlation_heatmap.png`](images/correlation_heatmap.png).
+3. **Supply drives revenue roughly log-linearly.** Each doubling of active listings in a town-month corresponds to about a **+20%** median revenue. Bigger markets both command and support higher medians. See [`images/supply_vs_revenue.png`](images/supply_vs_revenue.png).
+4. **STR share of housing stock is a story feature, not a predictor.** `str_share_2025` barely moves the Ridge coefficient once county and supply are in the model. "How saturated is this town with STRs" is less informative for revenue than "where in the state and what time of year."
+5. **Hancock is noisy but sits in the right neighborhood.** Baseline MAE is **~$1,230/month** on the 105 Hancock town-months; MAPE is inflated by small numerators. The town-level data is lumpy because Hancock has 3–6 active listings in a typical month. The Module 24 ground-truth check against the author's own property's booking history is the real validation. See [`images/hancock_actual_vs_predicted.png`](images/hancock_actual_vs_predicted.png).
+
+## Limitations (what Module 20.1 does not solve)
+- **VHFA aggregates to town × month, so there is no per-listing data.** Features that would matter for a specific property — property type, specific amenities, photo quality, exact lat/lon, review text — are not available at this granularity.
+- **The dataset is Vermont-only.** The capstone's rural-STR thesis also covers the Adirondacks, northern NH, and western Maine, but Inside Airbnb does not cover those either, and VHFA is a Vermont agency.
+- **The dataset ends September 2026.** Fall foliage 2026 is partial coverage.
+- **Hancock itself is too small to train on.** Town-level median with 3–6 listings is noisy; real validation needs the author's own booking history, added in Module 24.
+
+## Next steps (Module 24 and beyond)
+- Ensemble models (random forest, gradient boosting) for the non-linear interactions Ridge can't capture, compared against this Module 20.1 baseline.
+- Geographic-holdout testing on comparable rural areas — requires acquiring Airbnb data for the Adirondacks, northern NH, and western Maine (likely scraping or an Inside Airbnb data request).
+- OpenStreetMap features: drive times to Boston / NYC / Montreal, distance to trails, lakes, ski areas, Green Mountain National Forest.
+- Zillow ZHVI/ZORI and county assessor data to turn revenue into cash-on-cash ROI.
+- NLP sentiment on guest reviews.
+- Monte Carlo simulation on rate / occupancy / cost uncertainty for a best-, typical-, and worst-case ROI band.
+- Ground-truth validation against the author's own Hancock, VT booking history.
+- A generative-AI chatbot as the delivery layer, where every number comes from the trained models rather than the LLM itself.
+
+## Repository structure
+```
+├── README.md                      (this file)
+├── requirements.txt
+├── notebooks/
+│   └── capstone_eda.ipynb         (EDA + baseline Ridge, executed with outputs)
+├── data/
+│   ├── raw/                       (VHFA .twbx and the extracted Hyper file)
+│   └── clean/                     (CSVs extracted from the Hyper file)
+├── images/                        (PNGs the notebook writes, referenced above)
+└── archive/
+    └── module_11/                 (prior used-car project, kept for reference)
+```
+
+## How to reproduce
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/capstone_eda.ipynb
+```
+The notebook reads only files from `data/clean/`, so the Tableau workbook does not need to be redownloaded. If `data/clean/` is empty, re-extract from `data/raw/str_snapshot.twbx` using the `tableauhyperapi` package (one-time setup, documented at the top of the notebook).
