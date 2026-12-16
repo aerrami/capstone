@@ -14,6 +14,10 @@ data/raw/twbx_extracted/
 # The original Tableau crosstab download — single-month, redundant with data/clean
 data/raw/str_by_town*.csv
 
+# Zillow raw CSVs are 96 MB each (over GitHub's 100 MB per-file limit); the
+# Vermont slice goes to data/clean/ instead. Rebuildable via scripts/fetch_zillow.py.
+data/raw/zillow/*.csv
+
 # Prior Module-11 used-car CSV: too large for a plain GitHub push
 archive/module_11/vehicles.csv
 

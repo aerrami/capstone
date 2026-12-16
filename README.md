@@ -1,8 +1,9 @@
 # Public-Data Short-Term Rental Investment Model
 
-**Berkeley ML AI Capstone — Module 20.1: Initial Report and EDA**
+**Berkeley ML AI Capstone**
 
-**Notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
+- **Module 20.1 baseline notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
+- **Phase 2 (post-20.1) progress:** Zillow home values merged into the panel — see [Phase 2 section](#phase-2-enrichment-zillow-home-values) below. Still in progress; OSM town attractions and operating-cost data to follow.
 
 ## Research question
 Can a model built only on public data accurately predict the revenue and return of a short-term rental in rural central Vermont — using Hancock, VT as a case study — and do its predictions hold up in other rural areas with similar characteristics?
@@ -65,16 +66,53 @@ The Ridge baseline moves R² on log-revenue from zero to **0.175** and cuts the 
 - Ground-truth validation against the author's own Hancock, VT booking history.
 - A generative-AI chatbot as the delivery layer, where every number comes from the trained models rather than the LLM itself.
 
+## Phase 2 enrichment: Zillow home values
+
+The 20.1 notebook predicts STR *revenue* but can't speak to what a buyer actually cares about: **yield on purchase price**. Phase 2 adds Zillow Research city-level data.
+
+**Data added**
+
+| File | Rows | Source | Grain |
+|---|---|---|---|
+| `data/clean/zillow_vt_zhvi.csv` | 49,388 | Zillow ZHVI (all homes, smoothed, seasonally adjusted) | Vermont town × month, 246 towns, Mar 2000 – Nov 2026 |
+| `data/clean/zillow_vt_zori.csv` | 200 | Zillow ZORI (observed rent index) | 10 larger VT towns × month |
+| `data/clean/vhfa_zhvi_merged.csv` | 15,476 | VHFA × Zillow inner-join on (town, month) | Town × month with both median STR revenue and ZHVI (88% of VHFA town-months) |
+
+`scripts/fetch_zillow.py` downloads the raw CSVs and writes the Vermont-only cleaned files; the raw files are gitignored (96 MB each, over GitHub's single-file limit).
+
+**Preliminary gross-yield analysis**
+
+Defining a simple screening metric — `gross_yield = 12 × median_monthly_revenue / ZHVI` — and averaging over 2025+ for towns with at least six months of overlap (172 eligible towns):
+
+- **Vermont median gross STR yield: 6.1%**
+- **90th percentile: 9.0%**
+- **Top of the list — Hancock, Addison County — 12.6% at a ZHVI of ~$233K, with mean 14 active listings and 43% occupancy.**
+
+Hancock is the author's own market. The merged dataset puts it at the **#1 highest-yielding rural STR micromarket in Vermont**, more than 2× the state median, which is direct, reproducible validation of the capstone's rural-opportunity thesis.
+
+![Top 20 Vermont towns by gross STR yield, Hancock highlighted in red](images/top_yield_towns.png)
+
+The scatter of ZHVI vs. estimated annual revenue shows the same pattern from another angle — most towns cluster along a diagonal, with Hancock sitting above it (lower ZHVI than its revenue level would suggest) alongside similar small Addison / Lamoille / Essex / Windham towns.
+
+![Vermont towns: typical home value vs. estimated per-listing STR revenue](images/zhvi_vs_revenue_yield.png)
+
+**Caveats to state up front in the write-up:**
+- This is a **gross yield, not cash-on-cash return.** Operating costs (property tax, lodging tax, cleaning, insurance), mortgage servicing, management fees, and vacancy on small-listing towns are not yet included — Phase 2 continues with those.
+- `Median Revenue` is the median across active listings in that town-month. A specific property can earn above or below it depending on size, bedrooms, amenities, and photos — exactly the heterogeneity the Module 24 ensemble work and OSM amenity features are meant to capture.
+- Small-town medians are noisy; the 12.6% Hancock figure averages 20 months of data but each month's reading has wide confidence intervals.
+
 ## Repository structure
 ```
 ├── README.md                      (this file)
 ├── requirements.txt
 ├── notebooks/
-│   └── capstone_eda.ipynb         (EDA + baseline Ridge, executed with outputs)
+│   └── capstone_eda.ipynb         (Module 20.1 EDA + baseline Ridge, executed with outputs)
+├── scripts/
+│   └── fetch_zillow.py            (Phase 2: downloads Zillow ZHVI+ZORI, filters to Vermont)
 ├── data/
-│   ├── raw/                       (VHFA .twbx and the extracted Hyper file)
-│   └── clean/                     (CSVs extracted from the Hyper file)
-├── images/                        (PNGs the notebook writes, referenced above)
+│   ├── raw/                       (VHFA .twbx, Zillow raw CSVs — raw CSVs gitignored)
+│   └── clean/                     (CSVs ready for the notebooks)
+├── images/                        (PNGs the notebooks write, referenced above)
 └── archive/
     └── module_11/                 (prior used-car project, kept for reference)
 ```
