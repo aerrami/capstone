@@ -3,7 +3,7 @@
 **Berkeley ML AI Capstone**
 
 - **Module 20.1 baseline notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
-- **Phase 2 progress:** Zillow home values ([Phase 2a](#phase-2-enrichment-zillow-home-values)) and OpenStreetMap town-attraction features ([Phase 2b](#phase-2b-openstreetmap-town-attraction-features)) merged into the panel. Still in progress; operating-cost data (property tax, lodging tax, mortgage rates) to follow.
+- **Phase 2 progress:** Zillow home values ([Phase 2a](#phase-2-enrichment-zillow-home-values)), OpenStreetMap town-attraction features ([Phase 2b](#phase-2b-openstreetmap-town-attraction-features)), and now VT property tax + rooms tax + FRED mortgage rates ([Phase 2c](#phase-2c-operating-costs-and-cash-on-cash-roi)) merged into the panel. The headline shift from Phase 2c: **only 5 of 172 analyzed VT towns are cash-flow positive at today's 7.22% mortgage rate**, and Hancock is #4.
 
 ## Research question
 Can a model built only on public data accurately predict the revenue and return of a short-term rental in rural central Vermont — using Hancock, VT as a case study — and do its predictions hold up in other rural areas with similar characteristics?
@@ -145,6 +145,52 @@ Seasonality still dominates (foliage +49.5%, mud season −43.9%, summer +44.9%)
 
 Hancock's OSM features: 4.2 km to the nearest ski area, 3 ski areas within 25 km, 34 trailheads within 15 km, 229 km (≈3.5 hr) from Boston, 185 km (≈3 hr) from Montreal. Dense attractions, within weekend-trip range of two major cities, inside Green Mountain National Forest — a textbook rural-STR profile — paired with a ZHVI of only $233K. The combination is what makes its 12.6% gross yield reproducible rather than a fluke.
 
+## Phase 2c: operating costs and cash-on-cash ROI
+
+Phase 2a and 2b showed that Hancock sits at the top of Vermont gross yields and has a textbook rural-STR attraction profile. But a 12.6% **gross** yield ratio does not say whether the property actually cash-flows — that depends on property tax, mortgage servicing cost, and operating expenses. Phase 2c adds the cost side.
+
+**Data added**
+
+| File | Rows | Source | Grain |
+|---|---|---|---|
+| `data/clean/fred_mortgage_30y.csv` | 669 | FRED series `MORTGAGE30US` | Monthly-average 30-year fixed rate, 1971-04 → 2026-12 |
+| `data/clean/vt_property_tax.csv` | 264 | VT Dept of Taxes: FY26 ed-rate XLSX + 2025 PVR supplemental | Per-town CLA, education rate (homestead + nonhomestead), municipal rate, total nonhomestead rate |
+| `data/clean/vt_rooms_tax.csv` | 47 | VT Dept of Taxes Local Option Tax page (HTML tables) | VT towns with a 1% local-option rooms tax on top of the 9% state rate |
+| `data/clean/vt_town_cash_flow.csv` | 172 | derived | Per-town pro-forma: ZHVI, annual revenue, property tax, mortgage, NOI, cap rate, cash-on-cash, DSCR |
+
+`scripts/fetch_operating_costs.py` runs all three pulls; outputs are cached under `data/raw/vt_tax/` and `data/raw/fred/`. Pass `--refresh` to re-download.
+
+**Pro-forma assumptions (per-town, standard investment-property template)**
+
+- **Purchase price** = 2025+ average Zillow ZHVI for the town
+- **Down payment** = 20%; **mortgage** = 30-year fixed at the latest FRED monthly rate (7.22% as of Dec 2026)
+- **Annual revenue** = 12 × 2025+ average VHFA median monthly revenue
+- **Property tax** = ZHVI × town nonhomestead rate (`ed_nonhomestead_rate + municipal_rate`)
+- **Operating expense** = 20% of annual revenue (management + cleaning + utilities + insurance + supplies), an industry mid-range estimate — a sensitivity here is in-scope for Module 24
+- **NOI** = revenue − tax − opex; **cap rate** = NOI / ZHVI; **cash flow** = NOI − annual mortgage; **cash-on-cash ROI** = cash flow / down payment; **DSCR** = NOI / annual mortgage
+
+**The headline**
+
+![Cash-on-cash ranking](images/cash_on_cash_ranking.png)
+
+At today's 7.22% mortgage rate, **only 5 of 172 analyzed VT towns produce positive cash-on-cash ROI** under this pro-forma, and only one (Troy) clears the 1.25 DSCR hurdle lenders typically require for investment property. The top 5:
+
+| Rank | Town | ZHVI | Annual revenue | Cap rate | Cash-on-cash | DSCR | Local-option rooms tax |
+|---|---|---|---|---|---|---|---|
+| 1 | Troy | $302K | $34,757 | 7.7% | **+6.1%** | 1.19 | No |
+| 2 | Whitingham | $329K | $36,808 | 7.2% | +3.4% | 1.11 | No |
+| 3 | Eden | $301K | $36,668 | 7.1% | +3.0% | 1.09 | No |
+| 4 | **Hancock** | **$233K** | **$29,326** | **7.1%** | **+2.7%** | **1.08** | **No** |
+| 5 | Granville | $248K | $29,961 | 6.9% | +1.8% | 1.06 | No |
+
+Hancock's full pro-forma: $233K purchase → $47K down → $29K annual revenue → $7K property tax → $6K opex → $16K NOI → $15K mortgage → **$1,252 annual cash flow on a $47K down payment = 2.7% cash-on-cash**. Modest in absolute terms, but it is the only ski-adjacent town in the top 5 (the other four cash-flowing towns are rural non-ski towns with lower gross yields and lower total return potential).
+
+**The story shift**
+
+Phase 2a's "Hancock has the #1 gross yield in Vermont" is still true. Phase 2c reveals **why that matters**: once you honestly account for today's mortgage cost, most of Vermont's high-gross-yield towns actually lose money every year. Ludlow (Okemo ski town) has a 5.8% cap rate but **−3.6% cash-on-cash** because its $580K home price means the mortgage ($37.9K/yr) swamps the NOI ($33.7K/yr). The bar is not "find a high-yield town" — it is **"find a town where revenue × cap rate exceeds the current debt-service cost on today's price,"** and that is a very short list right now.
+
+For a buyer with an existing low-rate mortgage, or paying cash, or operating well above the median occupancy, the picture is more favorable than this pro-forma — these assumptions are the honest baseline for a cold buyer purchasing at market today.
+
 ## Repository structure
 ```
 ├── README.md                      (this file)
@@ -153,9 +199,10 @@ Hancock's OSM features: 4.2 km to the nearest ski area, 3 ski areas within 25 km
 │   └── capstone_eda.ipynb         (Module 20.1 EDA + baseline Ridge, executed with outputs)
 ├── scripts/
 │   ├── fetch_zillow.py            (Phase 2a: Zillow ZHVI+ZORI download + VT filter)
-│   └── fetch_osm.py               (Phase 2b: Overpass API + per-town feature engineering)
+│   ├── fetch_osm.py               (Phase 2b: Overpass API + per-town feature engineering)
+│   └── fetch_operating_costs.py   (Phase 2c: FRED mortgage + VT property tax + VT rooms tax)
 ├── data/
-│   ├── raw/                       (VHFA .twbx, Zillow raw CSVs, OSM JSON — raw CSVs/.hyper gitignored)
+│   ├── raw/                       (VHFA .twbx, Zillow raw CSVs, OSM JSON, VT tax XLSX — bulky CSVs gitignored)
 │   └── clean/                     (CSVs ready for the notebooks)
 ├── images/                        (PNGs the notebooks write, referenced above)
 └── archive/
