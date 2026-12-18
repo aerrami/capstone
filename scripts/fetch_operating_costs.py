@@ -1,4 +1,4 @@
-"""Fetch operating-cost signals for the Vermont STR investment model (Phase 2c).
+"""Fetch operating-cost signals for ColdHollow (Phase 2c).
 
 Three streams, three authoritative sources:
 

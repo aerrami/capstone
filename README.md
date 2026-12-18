@@ -1,6 +1,6 @@
-# Public-Data Short-Term Rental Investment Model
+# ColdHollow
 
-**Berkeley ML AI Capstone**
+**Rural Vermont short-term-rental investment model, built on free public data.** Berkeley ML AI Capstone.
 
 - **Module 20.1 baseline notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
 - **Phase 2 progress:** Zillow home values ([Phase 2a](#phase-2-enrichment-zillow-home-values)), OpenStreetMap town-attraction features ([Phase 2b](#phase-2b-openstreetmap-town-attraction-features)), and now VT property tax + rooms tax + FRED mortgage rates ([Phase 2c](#phase-2c-operating-costs-and-cash-on-cash-roi)) merged into the panel. The headline shift from Phase 2c: **only 5 of 172 analyzed VT towns are cash-flow positive at today's 7.22% mortgage rate**, and Hancock is #4.
