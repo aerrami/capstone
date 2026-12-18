@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coldhollow"
+version = "0.1.0"
+description = "Public-data short-term-rental investment model for rural Vermont and the Northeast."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Abdel Errami"}]
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+notebooks = ["matplotlib>=3.8", "seaborn>=0.13", "jupyter>=1.0"]
+fetch = ["requests>=2.31", "openpyxl>=3.1", "tableauhyperapi>=0.0.19400"]
+
+[tool.setuptools.packages.find]
+include = ["coldhollow*"]
+exclude = ["notebooks*", "scripts*", "data*", "archive*", "docs*", "images*"]

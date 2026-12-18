@@ -3,7 +3,9 @@
 **Rural Vermont short-term-rental investment model, built on free public data.** Berkeley ML AI Capstone.
 
 - **Module 20.1 baseline notebook:** [notebooks/capstone_eda.ipynb](notebooks/capstone_eda.ipynb)
+- **Module 24 ensemble notebook:** [notebooks/module_24_ensembles.ipynb](notebooks/module_24_ensembles.ipynb) — Random Forest cuts the Ridge baseline's typical dollar error from ~$981 to ~$626/month (**-36% MAE**) and lifts R² on log-revenue from 0.175 to **0.444**. Honest leave-one-county-out holdout drops it to **0.234** — still above the Ridge baseline, which is the real-world generalization floor.
 - **Phase 2 progress:** Zillow home values ([Phase 2a](#phase-2-enrichment-zillow-home-values)), OpenStreetMap town-attraction features ([Phase 2b](#phase-2b-openstreetmap-town-attraction-features)), and now VT property tax + rooms tax + FRED mortgage rates ([Phase 2c](#phase-2c-operating-costs-and-cash-on-cash-roi)) merged into the panel. The headline shift from Phase 2c: **only 5 of 172 analyzed VT towns are cash-flow positive at today's 7.22% mortgage rate**, and Hancock is #4.
+- **Package:** `pip install -e .` installs `coldhollow` — flat modules for data loading (`coldhollow.data`), feature engineering (`coldhollow.features`), the Ridge baseline (`coldhollow.models`), and Module 24 ensembles (`coldhollow.ensembles`). The Module 24 notebook is deliberately thin because the models are reproducible from a few lines of API.
 
 ## Research question
 Can a model built only on public data accurately predict the revenue and return of a short-term rental in rural central Vermont — using Hancock, VT as a case study — and do its predictions hold up in other rural areas with similar characteristics?
@@ -39,8 +41,12 @@ Coverage is January 2018 through September 2026 across 202 Vermont towns (includ
 | Mean baseline | 2.07 | 0.00 | $1,159 | 123.4 |
 | Linear regression | 1.88 | 0.175 | $981 | 87.9 |
 | **Ridge (CV-tuned, α=10)** | **1.88** | **0.175** | **$981** | **87.9** |
+| Gradient Boosting (Module 24) | 1.59 | 0.408 | $767 | 62.3 |
+| **Random Forest (Module 24)** | **1.54** | **0.444** | **$626** | **56.0** |
 
-The Ridge baseline moves R² on log-revenue from zero to **0.175** and cuts the typical dollar error by about **15%** relative to always predicting the mean. Ridge and plain Linear regression perform the same at this feature count — with only 8 numeric features and 20 one-hot columns, regularization has little to do, which is a planned signal to escalate to ensemble models in Module 24. 88% MAPE is high but expected for a dataset where many small-town months have reported median revenues of a few hundred dollars (a $100 error on a $200 reading is a 50% MAPE even when the model is in the right neighborhood).
+The Ridge baseline moves R² on log-revenue from zero to **0.175** and cuts the typical dollar error by about **15%** relative to always predicting the mean. Ridge and plain Linear regression perform the same at this feature count — with only 8 numeric features and 20 one-hot columns, regularization has little to do, which was the planned signal to escalate to ensemble models in Module 24. 88% MAPE is high but expected for a dataset where many small-town months have reported median revenues of a few hundred dollars (a $100 error on a $200 reading is a 50% MAPE even when the model is in the right neighborhood).
+
+**Module 24: Random Forest wins by a lot.** On the same 80/20 split and the same features, Random Forest more than doubles the Ridge R² (0.175 → 0.444) and cuts typical dollar error from $981 to $626/month — about **-36% MAE**. Ridge is linear in standardized features, but Vermont STR revenue is not: foliage weekends in ski-adjacent towns, supply saturation in larger markets, and season × county interactions are all non-linear. RF and GBM find those implicitly. Honest caveat from the geographic holdout: leave-one-county-out cross-validation (GroupKFold grouped by county, 5 folds) drops Random Forest R² to about **0.234** — still above the Ridge baseline's random-split floor, but a reminder that about half the headline gain over Ridge comes from within-county information that only exists because the random split put adjacent months of the same county into both halves. The ~0.23 figure is the honest read for predicting into a brand-new rural Northeast market with no local training data.
 
 ## Key findings
 
@@ -194,24 +200,48 @@ For a buyer with an existing low-rate mortgage, or paying cash, or operating wel
 ## Repository structure
 ```
 ├── README.md                      (this file)
+├── pyproject.toml                 (installable `coldhollow` package)
 ├── requirements.txt
+├── coldhollow/                    (importable package)
+│   ├── __init__.py
+│   ├── data.py                    (loaders: panel, ZHVI, OSM, FRED, VT tax, pro-forma)
+│   ├── features.py                (season bin, log transforms, housing-stock merge)
+│   ├── models.py                  (Ridge pipeline, grid-search, metrics reporter)
+│   └── ensembles.py               (RandomForest, GradientBoosting, leave-one-county-out)
 ├── notebooks/
-│   └── capstone_eda.ipynb         (Module 20.1 EDA + baseline Ridge, executed with outputs)
+│   ├── capstone_eda.ipynb         (Module 20.1 EDA + baseline Ridge)
+│   └── module_24_ensembles.ipynb  (Module 24: RF / GBM vs Ridge, geographic holdout)
 ├── scripts/
 │   ├── fetch_zillow.py            (Phase 2a: Zillow ZHVI+ZORI download + VT filter)
 │   ├── fetch_osm.py               (Phase 2b: Overpass API + per-town feature engineering)
 │   └── fetch_operating_costs.py   (Phase 2c: FRED mortgage + VT property tax + VT rooms tax)
 ├── data/
 │   ├── raw/                       (VHFA .twbx, Zillow raw CSVs, OSM JSON, VT tax XLSX — bulky CSVs gitignored)
-│   └── clean/                     (CSVs ready for the notebooks)
+│   └── clean/                     (CSVs the loaders read)
 ├── images/                        (PNGs the notebooks write, referenced above)
+├── docs/                          (strategic docs — open-core plan etc.)
 └── archive/
     └── module_11/                 (prior used-car project, kept for reference)
 ```
 
 ## How to reproduce
 ```bash
-pip install -r requirements.txt
+pip install -e .                           # installs the `coldhollow` package
+pip install -r requirements.txt            # notebook/plotting extras
+
 jupyter notebook notebooks/capstone_eda.ipynb
+jupyter notebook notebooks/module_24_ensembles.ipynb
 ```
-The notebook reads only files from `data/clean/`, so the Tableau workbook does not need to be redownloaded. If `data/clean/` is empty, re-extract from `data/raw/str_snapshot.twbx` using the `tableauhyperapi` package (one-time setup, documented at the top of the notebook).
+The notebooks read only files from `data/clean/`, so the Tableau workbook does not need to be redownloaded. If `data/clean/` is empty, re-extract from `data/raw/str_snapshot.twbx` using the `tableauhyperapi` package (one-time setup, documented at the top of the Module 20.1 notebook).
+
+The Module 24 notebook is intentionally thin — the models live in `coldhollow/`, and the notebook is six API calls, four plots, and the narrative:
+
+```python
+import coldhollow as ch
+
+df = ch.features.build_training_frame()
+X_train, X_test, y_train, y_test = ch.models.split_xy(df)
+baseline_table, _ = ch.models.baseline_table(X_train, X_test, y_train, y_test)
+ensemble_table, fitted = ch.ensembles.compare_ensembles(X_train, X_test, y_train, y_test)
+loco = ch.ensembles.leave_one_county_out(df, ch.ensembles.random_forest_pipeline, n_splits=5)
+```
